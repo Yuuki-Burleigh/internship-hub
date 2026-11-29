@@ -1,47 +1,47 @@
 {
 "meta": {
-"generated_at": "2026-11-28T21:59:06+00:00",
+"generated_at": "2026-11-29T21:59:31+00:00",
 "sources": {
-"greenhouse:tanium": "ok: 67 read, 0 kept",
-"greenhouse:datadog": "ok: 392 read, 0 kept",
-"greenhouse:gitlab": "ok: 244 read, 1 kept",
-"greenhouse:verkada": "ok: 349 read, 4 kept",
+"greenhouse:tanium": "ok: 66 read, 0 kept",
 "github:vanshb03/New-Grad-2027": "ok: 822 read, 822 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2256 read, 2256 kept",
+"greenhouse:okta": "ok: 360 read, 0 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2253 read, 2253 kept",
+"greenhouse:samsara": "ok: 311 read, 0 kept",
 "greenhouse:coreweave": "ok: 317 read, 10 kept",
-"greenhouse:samsara": "ok: 299 read, 0 kept",
 "greenhouse:vercel": "ok: 85 read, 0 kept",
-"greenhouse:cloudflare": "ok: 532 read, 0 kept",
-"greenhouse:fastly": "ok: 51 read, 0 kept",
+"greenhouse:datadog": "ok: 392 read, 0 kept",
+"greenhouse:verkada": "ok: 349 read, 4 kept",
 "greenhouse:figma": "ok: 140 read, 1 kept",
 "greenhouse:sambanovasystems": "ok: 90 read, 4 kept",
-"greenhouse:okta": "ok: 360 read, 0 kept",
-"greenhouse:scaleai": "ok: 158 read, 0 kept",
 "greenhouse:neuralink": "ok: 75 read, 7 kept",
+"greenhouse:fastly": "ok: 51 read, 0 kept",
+"greenhouse:scaleai": "ok: 158 read, 0 kept",
 "greenhouse:xai": "ok: 300 read, 0 kept",
 "greenhouse:tenstorrent": "ok: 153 read, 0 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2869 read, 2869 kept",
-"ashby:lambda": "ok: 101 read, 0 kept",
+"greenhouse:gitlab": "ok: 244 read, 1 kept",
 "ashby:replit": "ok: 38 read, 2 kept",
-"amazon:network intern": "ok: 4 read, 1 kept",
-"amazon:help desk": "ok: 9 read, 0 kept",
-"amazon:data center technician": "ok: 100 read, 20 kept",
-"amazon:IT support": "ok: 100 read, 4 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2265 read, 2265 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2868 read, 2868 kept",
 "greenhouse:axon": "ok: 458 read, 0 kept",
-"amazon:network technician": "ok: 100 read, 5 kept",
+"ashby:lambda": "ok: 101 read, 0 kept",
+"amazon:data center technician": "ok: 100 read, 20 kept",
 "ashby:crusoe": "ok: 301 read, 0 kept",
+"greenhouse:cloudflare": "ok: 532 read, 0 kept",
 "ashby:notion": "ok: 174 read, 0 kept",
+"amazon:network intern": "ok: 4 read, 1 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2262 read, 2262 kept",
+"amazon:security intern": "ok: 12 read, 3 kept",
+"amazon:help desk": "ok: 9 read, 0 kept",
+"amazon:network technician": "ok: 100 read, 5 kept",
 "github:LuisaE/opportunities": "ok: 46 read, 46 kept",
 "lever:palantir": "ok: 305 read, 9 kept",
-"amazon:security intern": "ok: 12 read, 3 kept",
+"amazon:IT support": "ok: 100 read, 1 kept",
 "amazon:IT intern": "ok: 100 read, 8 kept",
-"ashby:openai": "ok: 876 read, 1 kept",
+"ashby:openai": "ok: 877 read, 1 kept",
 "greenhouse:spacex": "ok: 2891 read, 10 kept"
 },
 "carried_from_failed_sources": 0,
 "count": 557,
-"new_today": 11
+"new_today": 1
 },
 "listings": [
 {
@@ -67,32 +67,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-11-28",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "IT Support Engineer I, OpsTech Solutions (OTS)",
-"url": "https://www.amazon.jobs/en/jobs/10615902/it-support-engineer-i-opstech-solutions-ots",
-"locations": [
-"Castleton, NY"
-],
-"posted": "2026-11-27",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:IT support"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "01f8d9fa46ea",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-11-27",
 "stale": false
 },
 {
@@ -2915,6 +2889,31 @@
 ],
 "underclass": false,
 "first_seen": "2026-11-10",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "TTM Technologies",
+"title": "Electrical Design Engineer 1",
+"url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517",
+"locations": [
+"Farmingdale, NY"
+],
+"posted": "2026-11-09",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "6c0e90e19829",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-11-29",
 "stale": false
 },
 {
