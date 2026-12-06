@@ -1,49 +1,98 @@
 {
 "meta": {
-"generated_at": "2026-12-05T22:06:58+00:00",
+"generated_at": "2026-12-06T22:12:33+00:00",
 "sources": {
-"greenhouse:verkada": "ok: 341 read, 3 kept",
-"greenhouse:gitlab": "ok: 231 read, 1 kept",
+"github:vanshb03/New-Grad-2027": "ok: 838 read, 838 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2371 read, 2371 kept",
 "greenhouse:tanium": "ok: 65 read, 0 kept",
-"github:vanshb03/New-Grad-2027": "ok: 833 read, 833 kept",
-"greenhouse:vercel": "ok: 81 read, 0 kept",
-"greenhouse:datadog": "ok: 392 read, 0 kept",
-"greenhouse:fastly": "ok: 50 read, 0 kept",
 "greenhouse:figma": "ok: 132 read, 1 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2354 read, 2354 kept",
+"greenhouse:verkada": "ok: 341 read, 3 kept",
+"greenhouse:okta": "ok: 358 read, 0 kept",
+"greenhouse:datadog": "ok: 392 read, 0 kept",
 "greenhouse:sambanovasystems": "ok: 96 read, 4 kept",
-"greenhouse:neuralink": "ok: 76 read, 7 kept",
-"greenhouse:samsara": "ok: 292 read, 0 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2225 read, 2225 kept",
+"greenhouse:vercel": "ok: 81 read, 0 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2820 read, 2820 kept",
+"greenhouse:gitlab": "ok: 231 read, 1 kept",
+"greenhouse:fastly": "ok: 50 read, 0 kept",
+"greenhouse:samsara": "ok: 298 read, 0 kept",
 "greenhouse:coreweave": "ok: 331 read, 9 kept",
-"greenhouse:tenstorrent": "ok: 140 read, 0 kept",
+"greenhouse:neuralink": "ok: 76 read, 7 kept",
 "greenhouse:scaleai": "ok: 160 read, 0 kept",
-"greenhouse:okta": "ok: 360 read, 0 kept",
-"greenhouse:cloudflare": "ok: 539 read, 0 kept",
+"greenhouse:cloudflare": "ok: 540 read, 0 kept",
+"greenhouse:tenstorrent": "ok: 140 read, 0 kept",
 "ashby:replit": "ok: 38 read, 1 kept",
 "ashby:lambda": "ok: 106 read, 0 kept",
-"lever:palantir": "ok: 302 read, 9 kept",
 "ashby:notion": "ok: 177 read, 0 kept",
-"greenhouse:axon": "ok: 479 read, 1 kept",
-"ashby:crusoe": "ok: 296 read, 0 kept",
-"amazon:data center technician": "ok: 100 read, 18 kept",
-"amazon:network technician": "ok: 100 read, 5 kept",
-"amazon:help desk": "ok: 23 read, 0 kept",
 "amazon:network intern": "ok: 4 read, 1 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2228 read, 2228 kept",
-"amazon:IT support": "ok: 100 read, 2 kept",
-"amazon:security intern": "ok: 13 read, 3 kept",
+"ashby:crusoe": "ok: 295 read, 0 kept",
+"amazon:help desk": "ok: 23 read, 0 kept",
 "github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2787 read, 2787 kept",
+"amazon:data center technician": "ok: 100 read, 18 kept",
+"amazon:IT support": "ok: 100 read, 2 kept",
+"greenhouse:axon": "ok: 478 read, 1 kept",
+"amazon:security intern": "ok: 13 read, 3 kept",
+"amazon:network technician": "ok: 100 read, 5 kept",
 "amazon:IT intern": "ok: 100 read, 6 kept",
 "ashby:openai": "ok: 884 read, 1 kept",
-"greenhouse:spacex": "ok: 3363 read, 15 kept",
+"greenhouse:spacex": "ok: 3361 read, 15 kept",
+"lever:palantir": "ok: 302 read, 9 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
 "count": 544,
-"new_today": 18
+"new_today": 6
 },
 "listings": [
+{
+"section": "newgrad",
+"company": "NetApp",
+"title": "Software Engineer, Cloud",
+"url": "https://go.vansh.nyc/1TA",
+"locations": [
+"Research Triangle Park, NC"
+],
+"posted": "2026-12-06",
+"terms": [],
+"degrees": [],
+"sources": [
+"vanshb03/New-Grad-2027"
+],
+"reqs": null,
+"id": "3b83f9b4c8d5",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-06",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "IT Support Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8969965002?gh_jid=8969965002",
+"locations": [
+"Redmond, WA"
+],
+"posted": "2026-12-04",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "ede775511742",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-06",
+"stale": false
+},
 {
 "section": "newgrad",
 "company": "Abbott",
@@ -170,81 +219,26 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "SpaceX",
-"title": "IT Support Technician (Logistics)",
-"url": "https://boards.greenhouse.io/spacex/jobs/8971351002?gh_jid=8971351002",
+"section": "newgrad",
+"company": "Oracle",
+"title": "Site Reliability Engineer 1",
+"url": "https://go.vansh.nyc/1TG",
 "locations": [
-"Palo Alto, CA"
+"Nashville, TN"
 ],
 "posted": "2026-12-03",
 "terms": [],
 "degrees": [],
 "sources": [
-"greenhouse:spacex"
+"vanshb03/New-Grad-2027"
 ],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "14a9f3f10494",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-05",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician, DCC Communities",
-"url": "https://www.amazon.jobs/en/jobs/10620330/data-center-technician-dcc-communities",
-"locations": [
-"Canton, MS"
-],
-"posted": "2026-12-03",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "5c6efd991034",
+"reqs": null,
+"id": "0cb9b521fcef",
 "tags": [
 "Cloud & Infra"
 ],
 "underclass": false,
-"first_seen": "2026-12-04",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician, ADC InfraOps DCO Tech",
-"url": "https://www.amazon.jobs/en/jobs/10620157/data-center-technician-adc-infraops-dco-tech",
-"locations": [
-"Hilliard, OH"
-],
-"posted": "2026-12-03",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "2fec6bfd5b93",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-04",
+"first_seen": "2026-12-06",
 "stale": false
 },
 {
@@ -372,6 +366,58 @@
 ],
 "reqs": null,
 "id": "adb88a005192",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-04",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician, DCC Communities",
+"url": "https://www.amazon.jobs/en/jobs/10620330/data-center-technician-dcc-communities",
+"locations": [
+"Canton, MS"
+],
+"posted": "2026-12-03",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "5c6efd991034",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-04",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician, ADC InfraOps DCO Tech",
+"url": "https://www.amazon.jobs/en/jobs/10620157/data-center-technician-adc-infraops-dco-tech",
+"locations": [
+"Hilliard, OH"
+],
+"posted": "2026-12-03",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": null
+},
+"id": "2fec6bfd5b93",
 "tags": [
 "Cloud & Infra"
 ],
@@ -943,32 +989,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "Axon",
-"title": "Technical Software Support Engineer I",
-"url": "https://job-boards.greenhouse.io/axon/jobs/7822062003",
-"locations": [
-"Scottsdale, Arizona, United States"
-],
-"posted": "2026-11-30",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:axon"
-],
-"reqs": {
-"degree": "not mentioned",
-"years": null
-},
-"id": "d31856ddc4f5",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-01",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Carnegie Mellon University",
 "title": "Research Assistant - College of Engineering - Department of Electrical and Computer Engineering",
@@ -1013,6 +1033,32 @@
 "id": "b9fb6b4c8716",
 "tags": [
 "Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-01",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Axon",
+"title": "Technical Software Support Engineer I",
+"url": "https://job-boards.greenhouse.io/axon/jobs/7822062003",
+"locations": [
+"Scottsdale, Arizona, United States"
+],
+"posted": "2026-11-30",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:axon"
+],
+"reqs": {
+"degree": "not mentioned",
+"years": null
+},
+"id": "d31856ddc4f5",
+"tags": [
+"IT & Support"
 ],
 "underclass": false,
 "first_seen": "2026-12-01",
@@ -1194,29 +1240,29 @@
 "stale": false
 },
 {
-"section": "newgrad",
-"company": "Microsoft",
-"title": "Software Engineer-Securing AI",
-"url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
+"section": "qualify",
+"company": "SpaceX",
+"title": "IT Support Technician (Logistics)",
+"url": "https://boards.greenhouse.io/spacex/jobs/8959533002?gh_jid=8959533002",
 "locations": [
-"Redmond, WA"
+"New York City, NY"
 ],
 "posted": "2026-11-24",
 "terms": [],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
+"degrees": [],
 "sources": [
-"SimplifyJobs/New-Grad-Positions"
+"greenhouse:spacex"
 ],
-"reqs": null,
-"id": "4c29fc1b260a",
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "39f35d0b73b6",
 "tags": [
-"Security"
+"IT & Support"
 ],
 "underclass": false,
-"first_seen": "2026-12-05",
+"first_seen": "2026-12-06",
 "stale": false
 },
 {
@@ -1263,58 +1309,6 @@
 "id": "ed26007e5217",
 "tags": [],
 "underclass": true,
-"first_seen": "2026-11-24",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician",
-"url": "https://www.amazon.jobs/en/jobs/10612858/data-center-technician",
-"locations": [
-"New Carlisle, IN"
-],
-"posted": "2026-11-24",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "0ed04044dc34",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-11-24",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician (Night)",
-"url": "https://www.amazon.jobs/en/jobs/10613319/data-center-technician-night",
-"locations": [
-"Glendale, AZ"
-],
-"posted": "2026-11-24",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "731f461803cf",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
 "first_seen": "2026-11-24",
 "stale": false
 },
@@ -1413,6 +1407,58 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician",
+"url": "https://www.amazon.jobs/en/jobs/10612858/data-center-technician",
+"locations": [
+"New Carlisle, IN"
+],
+"posted": "2026-11-24",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "0ed04044dc34",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-11-24",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician (Night)",
+"url": "https://www.amazon.jobs/en/jobs/10613319/data-center-technician-night",
+"locations": [
+"Glendale, AZ"
+],
+"posted": "2026-11-24",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "731f461803cf",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-11-24",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "Fiserv",
 "title": "Product Support Engineer",
@@ -1461,32 +1507,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-11-26",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Muskogee, OK (Mid-day shift)",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4731092006",
-"locations": [
-"Muskogee, OK"
-],
-"posted": "2026-11-23",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "30087bceef5f",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-11-24",
 "stale": false
 },
 {
@@ -1583,6 +1603,32 @@
 ],
 "reqs": null,
 "id": "f06a29b16884",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-11-24",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "CoreWeave",
+"title": "Data Center Technician - Muskogee, OK (Mid-day shift)",
+"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4731092006",
+"locations": [
+"Muskogee, OK"
+],
+"posted": "2026-11-23",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:coreweave"
+],
+"reqs": {
+"degree": "equivalent ok",
+"years": null
+},
+"id": "30087bceef5f",
 "tags": [
 "Cloud & Infra"
 ],
@@ -3370,6 +3416,32 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "CoreWeave",
+"title": "Data Center Technician - Sandusky, OH",
+"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4723558006",
+"locations": [
+"Sandusky, OH"
+],
+"posted": "2026-11-09",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:coreweave"
+],
+"reqs": {
+"degree": "equivalent ok",
+"years": null
+},
+"id": "a1d451ab0fcc",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-06",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "TTM Technologies",
 "title": "Electrical Design Engineer 1",
@@ -3619,32 +3691,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Miami, FL",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4727033006",
-"locations": [
-"Miami, FL"
-],
-"posted": "2026-11-05",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "f9e710e6d193",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-11-06",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Ultima Genomics",
 "title": "Firmware Engineer 1",
@@ -3691,6 +3737,32 @@
 "id": "66974fec46ba",
 "tags": [
 "Hardware"
+],
+"underclass": false,
+"first_seen": "2026-11-06",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "CoreWeave",
+"title": "Data Center Technician - Miami, FL",
+"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4727033006",
+"locations": [
+"Miami, FL"
+],
+"posted": "2026-11-05",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:coreweave"
+],
+"reqs": {
+"degree": "equivalent ok",
+"years": null
+},
+"id": "f9e710e6d193",
+"tags": [
+"Cloud & Infra"
 ],
 "underclass": false,
 "first_seen": "2026-11-06",
@@ -5331,32 +5403,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "SpaceX",
-"title": "IT Support Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8924774002?gh_jid=8924774002",
-"locations": [
-"McGregor, TX"
-],
-"posted": "2026-10-30",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "c3d6486b2d98",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-05",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Kairos Power",
 "title": "Firmware Development Engineer",
@@ -5893,32 +5939,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-28",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "SpaceX",
-"title": "Data Center Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8919885002?gh_jid=8919885002",
-"locations": [
-"Bastrop, TX"
-],
-"posted": "2026-10-27",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "6a7ae693b674",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-05",
 "stale": false
 },
 {
@@ -6710,32 +6730,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Sandusky, OH",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4722834006",
-"locations": [
-"Sandusky, OH"
-],
-"posted": "2026-10-20",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "not mentioned",
-"years": null
-},
-"id": "5d2a36aaf80c",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-05",
 "stale": false
 },
 {
@@ -8234,6 +8228,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "Data Center Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8861870002?gh_jid=8861870002",
+"locations": [
+"Starbase, TX"
+],
+"posted": "2026-10-02",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": null
+},
+"id": "4e8149b5fe7a",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-06",
 "stale": false
 },
 {
@@ -13356,32 +13376,6 @@
 ],
 "reqs": null,
 "id": "70b463bccfcf",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "ZT Systems",
-"title": "Electrical Validation Engineer",
-"url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers/job/Georgetown-TX/Electrical-Validation-Engineer_R-104827",
-"locations": [
-"Secaucus, NJ",
-"Georgetown, TX"
-],
-"posted": "2026-04-10",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "d7b1d8aab04c",
 "tags": [
 "Hardware"
 ],
