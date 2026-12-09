@@ -1,49 +1,270 @@
 {
 "meta": {
-"generated_at": "2026-12-08T03:56:09+00:00",
+"generated_at": "2026-12-09T01:06:06+00:00",
 "sources": {
 "github:vanshb03/New-Grad-2027": "ok: 835 read, 835 kept",
-"greenhouse:tanium": "ok: 68 read, 0 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2384 read, 2384 kept",
-"greenhouse:gitlab": "ok: 229 read, 1 kept",
-"greenhouse:datadog": "ok: 390 read, 0 kept",
-"greenhouse:samsara": "ok: 311 read, 0 kept",
-"greenhouse:vercel": "ok: 84 read, 0 kept",
-"greenhouse:verkada": "ok: 342 read, 3 kept",
-"greenhouse:coreweave": "ok: 328 read, 11 kept",
-"greenhouse:fastly": "ok: 48 read, 0 kept",
-"greenhouse:figma": "ok: 137 read, 1 kept",
-"greenhouse:neuralink": "ok: 76 read, 7 kept",
+"greenhouse:tanium": "ok: 69 read, 0 kept",
+"greenhouse:okta": "ok: 344 read, 0 kept",
+"greenhouse:gitlab": "ok: 232 read, 1 kept",
+"greenhouse:coreweave": "ok: 324 read, 10 kept",
+"greenhouse:figma": "ok: 141 read, 1 kept",
+"greenhouse:samsara": "ok: 307 read, 0 kept",
+"greenhouse:verkada": "ok: 344 read, 3 kept",
+"greenhouse:datadog": "ok: 394 read, 0 kept",
+"greenhouse:vercel": "ok: 81 read, 0 kept",
+"greenhouse:fastly": "ok: 51 read, 0 kept",
 "greenhouse:sambanovasystems": "ok: 100 read, 4 kept",
-"greenhouse:tenstorrent": "ok: 144 read, 0 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2793 read, 2793 kept",
-"greenhouse:okta": "ok: 350 read, 0 kept",
-"greenhouse:scaleai": "ok: 159 read, 0 kept",
+"greenhouse:tenstorrent": "ok: 143 read, 0 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2395 read, 2395 kept",
+"greenhouse:neuralink": "ok: 77 read, 7 kept",
+"greenhouse:scaleai": "ok: 161 read, 0 kept",
 "ashby:replit": "ok: 37 read, 1 kept",
-"ashby:lambda": "ok: 108 read, 0 kept",
-"greenhouse:cloudflare": "ok: 540 read, 0 kept",
-"greenhouse:axon": "ok: 466 read, 1 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2239 read, 2239 kept",
-"ashby:crusoe": "ok: 283 read, 0 kept",
-"ashby:notion": "ok: 173 read, 0 kept",
+"ashby:lambda": "ok: 113 read, 0 kept",
+"ashby:notion": "ok: 172 read, 0 kept",
+"ashby:crusoe": "ok: 275 read, 0 kept",
+"lever:palantir": "ok: 308 read, 9 kept",
+"amazon:data center technician": "ok: 100 read, 15 kept",
 "amazon:IT support": "ok: 100 read, 2 kept",
+"greenhouse:axon": "ok: 462 read, 1 kept",
+"greenhouse:cloudflare": "ok: 540 read, 0 kept",
+"amazon:help desk": "ok: 23 read, 0 kept",
 "amazon:network intern": "ok: 3 read, 1 kept",
 "amazon:security intern": "ok: 13 read, 3 kept",
-"amazon:data center technician": "ok: 100 read, 16 kept",
-"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"amazon:help desk": "ok: 23 read, 0 kept",
 "amazon:network technician": "ok: 100 read, 5 kept",
-"ashby:openai": "ok: 885 read, 1 kept",
-"lever:palantir": "ok: 302 read, 9 kept",
-"amazon:IT intern": "ok: 100 read, 6 kept",
-"greenhouse:spacex": "ok: 3376 read, 13 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2269 read, 2269 kept",
+"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2843 read, 2843 kept",
+"amazon:IT intern": "ok: 100 read, 5 kept",
+"ashby:openai": "ok: 879 read, 1 kept",
+"greenhouse:spacex": "ok: 3397 read, 14 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
-"count": 542,
-"new_today": 21
+"count": 544,
+"new_today": 13
 },
 "listings": [
+{
+"section": "newgrad",
+"company": "Hpe Simplivity",
+"title": "Cloud Engineer",
+"url": "https://go.vansh.nyc/1US",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [],
+"sources": [
+"vanshb03/New-Grad-2027"
+],
+"reqs": null,
+"id": "9dbdbb3fecd1",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Honeywell Aerospace",
+"title": "Hardware EEE Component Engineer 1",
+"url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130754",
+"locations": [
+"Phoenix, AZ"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "f5dfd3f8eaf8",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Amazon",
+"title": "Hardware Development Engineer LEO \u2013 Early Career",
+"url": "https://amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027",
+"locations": [
+"Seattle, WA",
+"SF",
+"Austin, TX",
+"Redmond, WA",
+"Santa Clara, CA",
+"Arlington County, Arlington, VA",
+"NYC",
+"Minneapolis, MN",
+"Bellevue, WA",
+"Sunnyvale, CA"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "804bc529c55d",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Amazon",
+"title": "ASIC Engineer",
+"url": "https://amazon.jobs/en/jobs/10613806/asic-engineer",
+"locations": [
+"Cupertino, CA"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "ca4b488c3545",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Booz Allen",
+"title": "Systems Engineer",
+"url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176",
+"locations": [
+"Honolulu, HI",
+"Annapolis Junction, MD",
+"Colorado Springs, CO",
+"McLean, VA",
+"Rome, NY",
+"Panama City, FL",
+"Charleston, SC",
+"Atlanta, GA",
+"Huntsville, AL",
+"San Diego, CA",
+"El Segundo, CA"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "462b221117c7",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Leidos",
+"title": "Early Career Electrical Design Engineer",
+"url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Electrical-Design-Engineer_R-00198679",
+"locations": [
+"Huntsville, AL"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "b648f7e20ec9",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Northrop Grumman",
+"title": "Associate Software Systems Engineer / Software Systems Engineer",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338",
+"locations": [
+"Huntsville, AL"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "9459129f87fd",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "Data Center Operations Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8972622002?gh_jid=8972622002",
+"locations": [
+"Atlanta, GA"
+],
+"posted": "2026-12-08",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "fdbc3c5e8355",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
 {
 "section": "newgrad",
 "company": "Vals AI",
@@ -60,32 +281,6 @@
 ],
 "reqs": null,
 "id": "f8dc2597bee6",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Hillsboro, OR",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4733904006",
-"locations": [
-"Hillsboro, OR"
-],
-"posted": "2026-12-07",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "51ffacd7a596",
 "tags": [
 "Cloud & Infra"
 ],
@@ -138,6 +333,58 @@
 "years": null
 },
 "id": "4fbf257c1b97",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-08",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician, ADC InfraOps DCO",
+"url": "https://www.amazon.jobs/en/jobs/10622751/data-center-technician-adc-infraops-dco",
+"locations": [
+"Aurora, CO"
+],
+"posted": "2026-12-07",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": null
+},
+"id": "b420f5520f4e",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-08",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician, DCC Communities",
+"url": "https://www.amazon.jobs/en/jobs/10621900/data-center-technician-dcc-communities",
+"locations": [
+"Wharton, TX"
+],
+"posted": "2026-12-07",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "60f10da46305",
 "tags": [
 "Cloud & Infra"
 ],
@@ -277,58 +524,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician, ADC InfraOps DCO",
-"url": "https://www.amazon.jobs/en/jobs/10622751/data-center-technician-adc-infraops-dco",
-"locations": [
-"Aurora, CO"
-],
-"posted": "2026-12-07",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:IT support"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "b420f5520f4e",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician, DCC Communities",
-"url": "https://www.amazon.jobs/en/jobs/10621900/data-center-technician-dcc-communities",
-"locations": [
-"Wharton, TX"
-],
-"posted": "2026-12-07",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:IT support"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "60f10da46305",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Hewlett Packard Enterprise",
 "title": "Cloud Software Developer",
@@ -398,32 +593,6 @@
 "id": "3b83f9b4c8d5",
 "tags": [
 "Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-06",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "SpaceX",
-"title": "IT Support Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8969965002?gh_jid=8969965002",
-"locations": [
-"Redmond, WA"
-],
-"posted": "2026-12-04",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "ede775511742",
-"tags": [
-"IT & Support"
 ],
 "underclass": false,
 "first_seen": "2026-12-06",
@@ -660,32 +829,6 @@
 },
 {
 "section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician, ADC InfraOps DCO Tech",
-"url": "https://www.amazon.jobs/en/jobs/10620157/data-center-technician-adc-infraops-dco-tech",
-"locations": [
-"Hilliard, OH"
-],
-"posted": "2026-12-03",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "2fec6bfd5b93",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-04",
-"stale": false
-},
-{
-"section": "qualify",
 "company": "SpaceX",
 "title": "IT Systems Administrator",
 "url": "https://boards.greenhouse.io/spacex/jobs/8970044002?gh_jid=8970044002",
@@ -822,31 +965,6 @@
 ],
 "reqs": null,
 "id": "e2e1805b1f3b",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-12-03",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Panduit",
-"title": "Embedded Firmware Development Engineer",
-"url": "https://panduit.wd1.myworkdayjobs.com/international/job/USA-IL-Tinley-Park-Rdg/Embedded-Firmware-Development-Engineer_R-30361-1",
-"locations": [
-"Tinley Park, IL"
-],
-"posted": "2026-12-02",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "8a0e7641d339",
 "tags": [
 "Hardware"
 ],
@@ -1114,31 +1232,6 @@
 ],
 "reqs": null,
 "id": "16269735fc9c",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-02",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "RTX",
-"title": "Systems Engineer 1 - Air Combat Test & Training",
-"url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineer-I---Air-Combat-Test---Training--ONSITE-_01892479",
-"locations": [
-"Cedar Rapids, IA"
-],
-"posted": "2026-12-01",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "e639728249bd",
 "tags": [
 "Cloud & Infra"
 ],
@@ -1495,6 +1588,32 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "Amazon",
+"title": "Data Center Technician",
+"url": "https://www.amazon.jobs/en/jobs/10612858/data-center-technician",
+"locations": [
+"New Carlisle, IN"
+],
+"posted": "2026-11-24",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:data center technician"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "0ed04044dc34",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-11-24",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "Karman Industries",
 "title": "Embedded Software Engineer",
@@ -1585,32 +1704,6 @@
 "id": "83de26149a10",
 "tags": [],
 "underclass": true,
-"first_seen": "2026-11-24",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "Amazon",
-"title": "Data Center Technician",
-"url": "https://www.amazon.jobs/en/jobs/10612858/data-center-technician",
-"locations": [
-"New Carlisle, IN"
-],
-"posted": "2026-11-24",
-"terms": [],
-"degrees": [],
-"sources": [
-"amazon:data center technician"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "0ed04044dc34",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
 "first_seen": "2026-11-24",
 "stale": false
 },
@@ -4593,6 +4686,29 @@
 },
 {
 "section": "newgrad",
+"company": "Shield AI",
+"title": "Staff Technician - Hardware Test",
+"url": "https://jobs.ashbyhq.com/shield/c2edad52-02ed-4e70-9aea-a56b18a8452f/application?embed=true",
+"locations": [
+"Dallas, TX"
+],
+"posted": "2026-11-02",
+"terms": [],
+"degrees": [],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "f5975530f4aa",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
 "company": "RTX",
 "title": "Electrical Engineer 1",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/AEGS-Pro-Electrical-Engineer-I--On-Site-_01886301",
@@ -5460,6 +5576,32 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "SpaceX",
+"title": "IT Support Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8924774002?gh_jid=8924774002",
+"locations": [
+"McGregor, TX"
+],
+"posted": "2026-10-30",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "c3d6486b2d98",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "Kairos Power",
 "title": "Firmware Development Engineer",
@@ -5724,29 +5866,6 @@
 },
 {
 "section": "newgrad",
-"company": "Johns Hopkins APL",
-"title": "New Grad 2027: Software Systems Engineer",
-"url": "https://go.vansh.nyc/10j",
-"locations": [
-"Laurel, MD"
-],
-"posted": "2026-10-30",
-"terms": [],
-"degrees": [],
-"sources": [
-"vanshb03/New-Grad-2027"
-],
-"reqs": null,
-"id": "74cb17610060",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-10-30",
-"stale": false
-},
-{
-"section": "newgrad",
 "company": "RTX",
 "title": "Electrical Engineer 1 - Parts, Libraries, and Obsolescence - Components Engineering",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Component-Electrical-Engineer-I--Hybrid-_01884915",
@@ -5863,31 +5982,6 @@
 "id": "a6ed855adab3",
 "tags": [
 "Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-30",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Johns Hopkins Applied Physics Laboratory",
-"title": "Software Systems Engineer",
-"url": "https://careers.jhuapl.edu/jobs/60601?icims=1",
-"locations": [
-"Laurel, MD"
-],
-"posted": "2026-10-29",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "ba02e642518b",
-"tags": [
-"Cloud & Infra"
 ],
 "underclass": false,
 "first_seen": "2026-10-30",
@@ -6024,32 +6118,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "SpaceX",
-"title": "Data Center Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8919885002?gh_jid=8919885002",
-"locations": [
-"Bastrop, TX"
-],
-"posted": "2026-10-27",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "6a7ae693b674",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "SambaNova Systems",
 "title": "Post-Silicon Validation Engineer New Grad",
@@ -6177,6 +6245,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-28",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "Executive IT Support Specialist",
+"url": "https://boards.greenhouse.io/spacex/jobs/8908024002?gh_jid=8908024002",
+"locations": [
+"McGregor, TX"
+],
+"posted": "2026-10-26",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "equivalent ok",
+"years": 1
+},
+"id": "fdbd45d12d26",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
 "stale": false
 },
 {
@@ -7837,6 +7931,32 @@
 },
 {
 "section": "newgrad",
+"company": "RTX",
+"title": "Embedded Security Software Engineer 1",
+"url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer-I--Onsite-_01881355",
+"locations": [
+"El Segundo, CA"
+],
+"posted": "2026-10-08",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "303f8e21c52b",
+"tags": [
+"Security",
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
+"stale": false
+},
+{
+"section": "newgrad",
 "company": "Brain Corp",
 "title": "Embedded Software Engineer 1 - Firmware",
 "url": "https://www.braincorp.com/open-positions?gh_jid=8879726002",
@@ -8262,6 +8382,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "Data Center Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8861870002?gh_jid=8861870002",
+"locations": [
+"Starbase, TX"
+],
+"posted": "2026-10-02",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": null
+},
+"id": "4e8149b5fe7a",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-09",
 "stale": false
 },
 {
@@ -10628,31 +10774,6 @@
 },
 {
 "section": "newgrad",
-"company": "General Dynamics Mission Systems",
-"title": "Systems Engineer",
-"url": "https://careers-gdms.icims.com/jobs/74470/job?mobile=true&needsRedirect=false",
-"locations": [
-"Pittsfield, MA"
-],
-"posted": "2026-08-21",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "176373f995ec",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-11-05",
-"stale": false
-},
-{
-"section": "newgrad",
 "company": "Susquehanna International Group",
 "title": "Trading System Engineer New Grad",
 "url": "https://careers-sig.icims.com/jobs/11349/job?mobile=true&needsRedirect=false",
@@ -12680,32 +12801,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "SpaceX",
-"title": "Executive IT Support Specialist",
-"url": "https://boards.greenhouse.io/spacex/jobs/8617198002?gh_jid=8617198002",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-07-06",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": 1
-},
-"id": "2925e0b54d04",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Pennsylvania State University",
 "title": "Computer Engineer",
@@ -12872,32 +12967,6 @@
 "id": "f1a634d129cb",
 "tags": [
 "Network"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Semtech",
-"title": "Hardware Applications Engineer - Sensing Solutions",
-"url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---San-Jose-CA/Senior-Electronic-Engineer_REQ3262",
-"locations": [
-"San Jose, CA"
-],
-"posted": "2026-06-13",
-"terms": [],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "475b16bad6e6",
-"tags": [
-"Hardware"
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
