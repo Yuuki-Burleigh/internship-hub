@@ -1,49 +1,507 @@
 {
 "meta": {
-"generated_at": "2026-12-11T07:25:14+00:00",
+"generated_at": "2026-12-12T07:21:18+00:00",
 "sources": {
-"greenhouse:tanium": "ok: 67 read, 0 kept",
-"greenhouse:gitlab": "ok: 233 read, 1 kept",
-"greenhouse:vercel": "ok: 78 read, 0 kept",
-"github:vanshb03/New-Grad-2027": "ok: 858 read, 858 kept",
-"greenhouse:datadog": "ok: 383 read, 0 kept",
+"github:vanshb03/New-Grad-2027": "ok: 861 read, 861 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2437 read, 2437 kept",
+"greenhouse:tanium": "ok: 70 read, 0 kept",
+"greenhouse:figma": "ok: 147 read, 1 kept",
+"greenhouse:vercel": "ok: 77 read, 0 kept",
+"greenhouse:okta": "ok: 345 read, 0 kept",
+"greenhouse:gitlab": "ok: 229 read, 0 kept",
+"greenhouse:datadog": "ok: 405 read, 0 kept",
 "greenhouse:verkada": "ok: 350 read, 3 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2418 read, 2418 kept",
-"greenhouse:fastly": "ok: 49 read, 0 kept",
-"greenhouse:figma": "ok: 150 read, 1 kept",
-"greenhouse:okta": "ok: 342 read, 0 kept",
-"greenhouse:coreweave": "ok: 330 read, 12 kept",
-"greenhouse:sambanovasystems": "ok: 98 read, 4 kept",
-"greenhouse:neuralink": "ok: 77 read, 7 kept",
-"greenhouse:samsara": "ok: 309 read, 0 kept",
-"greenhouse:tenstorrent": "ok: 142 read, 0 kept",
-"greenhouse:scaleai": "ok: 161 read, 0 kept",
+"greenhouse:fastly": "ok: 52 read, 0 kept",
+"greenhouse:scaleai": "ok: 162 read, 0 kept",
+"greenhouse:samsara": "ok: 314 read, 0 kept",
+"greenhouse:sambanovasystems": "ok: 97 read, 4 kept",
+"greenhouse:coreweave": "ok: 331 read, 12 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2808 read, 2808 kept",
+"greenhouse:neuralink": "ok: 80 read, 7 kept",
+"greenhouse:tenstorrent": "ok: 140 read, 0 kept",
 "ashby:replit": "ok: 36 read, 1 kept",
-"ashby:lambda": "ok: 116 read, 0 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2802 read, 2802 kept",
-"ashby:crusoe": "ok: 273 read, 0 kept",
-"greenhouse:cloudflare": "ok: 550 read, 0 kept",
+"greenhouse:axon": "ok: 466 read, 1 kept",
 "ashby:notion": "ok: 172 read, 0 kept",
-"greenhouse:axon": "ok: 470 read, 1 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2193 read, 2193 kept",
-"amazon:help desk": "ok: 25 read, 0 kept",
-"ashby:openai": "ok: 901 read, 1 kept",
-"amazon:security intern": "ok: 12 read, 2 kept",
+"ashby:lambda": "ok: 116 read, 0 kept",
+"ashby:crusoe": "ok: 263 read, 0 kept",
+"greenhouse:cloudflare": "ok: 553 read, 0 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2206 read, 2206 kept",
+"amazon:security intern": "ok: 13 read, 3 kept",
 "amazon:network intern": "ok: 3 read, 1 kept",
-"amazon:IT support": "ok: 100 read, 5 kept",
-"amazon:network technician": "ok: 100 read, 5 kept",
-"amazon:data center technician": "ok: 100 read, 34 kept",
 "github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"greenhouse:spacex": "ok: 3468 read, 16 kept",
-"amazon:IT intern": "ok: 100 read, 5 kept",
+"amazon:help desk": "ok: 24 read, 0 kept",
+"amazon:data center technician": "ok: 100 read, 34 kept",
+"amazon:IT support": "ok: 100 read, 5 kept",
+"amazon:IT intern": "ok: 100 read, 6 kept",
+"amazon:network technician": "ok: 100 read, 5 kept",
 "lever:palantir": "ok: 309 read, 9 kept",
+"ashby:openai": "ok: 905 read, 1 kept",
+"greenhouse:spacex": "ok: 3479 read, 16 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
-"count": 1032,
-"new_today": 28
+"count": 1036,
+"new_today": 19
 },
 "listings": [
+{
+"section": "intern",
+"company": "Amazon",
+"title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+"url": "https://go.vansh.nyc/1XU",
+"locations": [
+"Redmond, WA"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "0c0679c8109e",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Passive Logic",
+"title": "Embedded Systems Engineer Intern, Wireless Product",
+"url": "https://go.vansh.nyc/1Yc",
+"locations": [
+"Holladay, UT"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "5b1a87d0bca2",
+"tags": [
+"Network",
+"Cloud & Infra",
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "The Clearing House",
+"title": "Technology DevOps Intern",
+"url": "https://go.vansh.nyc/1Yj",
+"locations": [
+"New York, NY",
+"Winston-Salem, NC"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "30b8206532ab",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "The Clearing House",
+"title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+"url": "https://go.vansh.nyc/1Yl",
+"locations": [
+"Winston-Salem, NC"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "febf5fa42865",
+"tags": [
+"Security",
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "SAIC",
+"title": "SOC AI Cybersecurity Intern",
+"url": "https://go.vansh.nyc/1Yt",
+"locations": [
+"United States"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "35f319276cb1",
+"tags": [
+"Security"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Space Kinetic",
+"title": "Software Engineer Intern, Firmware",
+"url": "https://go.vansh.nyc/1Yz",
+"locations": [
+"El Segundo, CA"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "f1e5e2982214",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Blue Sky Innovators",
+"title": "DevSecOps and Cybersecurity Intern, CCI",
+"url": "https://go.vansh.nyc/1YA",
+"locations": [
+"Reston, VA"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "4fade3046970",
+"tags": [
+"Security"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Komatsu",
+"title": "Hardware Intern",
+"url": "https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800?ats=successfactors",
+"locations": [
+"Warrendale, PA"
+],
+"posted": "2026-12-11",
+"terms": [
+"N/A"
+],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "f212c98032f8",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Torch Technologies",
+"title": "Electrical Engineer Intern",
+"url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285",
+"locations": [
+"Huntsville, AL"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "a0f6141d7620",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Skyworks",
+"title": "Radio Frequency Integrated Circuit Design Co-op",
+"url": "https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300?ats=successfactors",
+"locations": [
+"Andover, MA"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "ce6470cdc2f1",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Atoms",
+"title": "Electrical Engineer Intern",
+"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980583002",
+"locations": [
+"SF"
+],
+"posted": "2026-12-11",
+"terms": [
+"Winter 2027",
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "5ab9b4c8e1e5",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Nokia",
+"title": "Optical Sensing Hardware Developer Co-op",
+"url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
+"locations": [
+"New Providence, NJ"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "f8dcec92b25b",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Motorola Solutions",
+"title": "Software Engineer Cybersecurity Services Intern",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
+"locations": [
+"Salt Lake City, UT",
+"Remote in USA",
+"Chicago, IL",
+"Ashburn, VA",
+"Schaumburg, IL",
+"Plantation, FL"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "ee468a29c9f9",
+"tags": [
+"Security"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Space Kinetic",
+"title": "Software Engineer Intern - Firmware - Engineering Development Program",
+"url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+"locations": [
+"El Segundo, CA"
+],
+"posted": "2026-12-11",
+"terms": [
+"Summer 2027"
+],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "14f5b4a22097",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "CarMax",
+"title": "Technology Intern",
+"url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
+"locations": [
+"Atlanta, GA"
+],
+"posted": "2026-12-11",
+"terms": [
+"N/A"
+],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "45897facdecc",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Base Power",
+"title": "Hardware Engineer Intern",
+"url": "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true",
+"locations": [
+"San Carlos, CA"
+],
+"posted": "2026-12-11",
+"terms": [
+"N/A"
+],
+"degrees": [],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "645194b59a15",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Amazon",
+"title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+"url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
+"locations": [
+"Arlington, VA"
+],
+"posted": "2026-12-11",
+"terms": [],
+"degrees": [],
+"sources": [
+"amazon:security intern"
+],
+"reqs": {
+"degree": "required",
+"years": null
+},
+"id": "f6e5785cf308",
+"tags": [
+"Security"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
 {
 "section": "intern",
 "company": "Lockheed Martin",
@@ -118,6 +576,56 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-11",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Hewlett Packard Enterprise",
+"title": "Cloud Developer Intern",
+"url": "https://go.vansh.nyc/1XO",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted": "2026-12-10",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "824450455307",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "intern",
+"company": "Universal Health Services",
+"title": "Information Security Analyst Intern",
+"url": "https://go.vansh.nyc/1Yf",
+"locations": [
+"Tredyffrin, PA"
+],
+"posted": "2026-12-10",
+"terms": [
+"Summer"
+],
+"degrees": [],
+"sources": [
+"vanshb03/Summer2027-Internships"
+],
+"reqs": null,
+"id": "2b507aada3b4",
+"tags": [
+"Security"
+],
+"underclass": false,
+"first_seen": "2026-12-12",
 "stale": false
 },
 {
@@ -358,33 +866,6 @@
 },
 {
 "section": "intern",
-"company": "Richmond National",
-"title": "Data Intern - IT Department",
-"url": "https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship",
-"locations": [
-"Glen Allen, VA"
-],
-"posted": "2026-12-10",
-"terms": [
-"Summer 2027"
-],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "88cac655bb3c",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-11",
-"stale": false
-},
-{
-"section": "intern",
 "company": "CrowdStrike",
 "title": "IT Launch Intern",
 "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
@@ -462,34 +943,6 @@
 ],
 "reqs": null,
 "id": "8bd4f750dc6b",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-11",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Hewlett Packard Enterprise",
-"title": "Cloud Developer Intern",
-"url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
-"locations": [
-"Sunnyvale, CA"
-],
-"posted": "2026-12-10",
-"terms": [
-"N/A"
-],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "d190e81111fd",
 "tags": [
 "Cloud & Infra"
 ],
@@ -5230,6 +5683,31 @@
 },
 {
 "section": "intern",
+"company": "Meta",
+"title": "Battery Engineer Intern - Battery Systems Engineering",
+"url": "https://www.metacareers.com/jobs/1165674205921515",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted": "2026-11-24",
+"terms": [
+"N/A"
+],
+"degrees": [],
+"sources": [
+"SimplifyJobs/Summer2027-Internships"
+],
+"reqs": null,
+"id": "ea0bbda8afd7",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-11-25",
+"stale": false
+},
+{
+"section": "intern",
 "company": "Neuralink",
 "title": "Electrical Test Engineer Intern",
 "url": "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
@@ -5249,31 +5727,6 @@
 "id": "81fc5b19e52f",
 "tags": [
 "Hardware"
-],
-"underclass": false,
-"first_seen": "2026-11-25",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Meta",
-"title": "Battery Engineer Intern - Battery Systems Engineering",
-"url": "https://www.metacareers.com/jobs/1165674205921515",
-"locations": [
-"Sunnyvale, CA"
-],
-"posted": "2026-11-24",
-"terms": [
-"N/A"
-],
-"degrees": [],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "ea0bbda8afd7",
-"tags": [
-"Cloud & Infra"
 ],
 "underclass": false,
 "first_seen": "2026-11-25",
@@ -9757,35 +10210,6 @@
 },
 {
 "section": "intern",
-"company": "Constellation Brands",
-"title": "Digital Manufacturing Technology Intern",
-"url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681",
-"locations": [
-"Rochester, NY",
-"San Antonio, TX"
-],
-"posted": "2026-11-10",
-"terms": [
-"N/A"
-],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "da999acab4ac",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-11-11",
-"stale": false
-},
-{
-"section": "intern",
 "company": "Samsung",
 "title": "5G Network Intelligence and Automation Intern",
 "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959",
@@ -11893,34 +12317,6 @@
 },
 {
 "section": "intern",
-"company": "Arch Capital Group",
-"title": "Originations Portal IT Intern",
-"url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135",
-"locations": [
-"Greensboro, NC"
-],
-"posted": "2026-11-03",
-"terms": [
-"Summer 2027"
-],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "db24b637f56f",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-03",
-"stale": false
-},
-{
-"section": "intern",
 "company": "Insulet Corporation",
 "title": "Embedded Software Test Engineering Co-op",
 "url": "https://go.vansh.nyc/1dp",
@@ -11967,31 +12363,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-11-10",
-"stale": false
-},
-{
-"section": "intern",
-"company": "General Dynamics Mission Systems",
-"title": "Electrical Engineering Intern, FPGA",
-"url": "https://go.vansh.nyc/1hW",
-"locations": [
-"Middletown, RI"
-],
-"posted": "2026-11-03",
-"terms": [
-"Summer"
-],
-"degrees": [],
-"sources": [
-"vanshb03/Summer2027-Internships"
-],
-"reqs": null,
-"id": "87c230cadb67",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-11-05",
 "stale": false
 },
 {
@@ -14809,35 +15180,6 @@
 },
 {
 "section": "intern",
-"company": "Skyworks",
-"title": "Digital Systems Engineering Intern",
-"url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500?ats=successfactors",
-"locations": [
-"United States"
-],
-"posted": "2026-10-28",
-"terms": [
-"N/A"
-],
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "7daf752ce2cf",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-06",
-"stale": false
-},
-{
-"section": "intern",
 "company": "Ericsson",
 "title": "Security Analyst Intern",
 "url": "https://go.vansh.nyc/1Q4",
@@ -15453,31 +15795,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-28",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Johns Hopkins APL",
-"title": "Cybersecurity Software Developer Intern",
-"url": "https://go.vansh.nyc/UB",
-"locations": [
-"Laurel, MD"
-],
-"posted": "2026-10-27",
-"terms": [
-"Winter"
-],
-"degrees": [],
-"sources": [
-"vanshb03/Summer2027-Internships"
-],
-"reqs": null,
-"id": "bb3da4ab77df",
-"tags": [
-"Security"
-],
-"underclass": false,
-"first_seen": "2026-10-27",
 "stale": false
 },
 {
@@ -17468,31 +17785,6 @@
 "tags": [
 "Cloud & Infra",
 "IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-10-26",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Rivian",
-"title": "Software Engineering Co-op, Embedded Software",
-"url": "https://go.vansh.nyc/RI",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-10-18",
-"terms": [
-"Spring"
-],
-"degrees": [],
-"sources": [
-"vanshb03/Summer2027-Internships"
-],
-"reqs": null,
-"id": "1ef53d740f54",
-"tags": [
-"Hardware"
 ],
 "underclass": false,
 "first_seen": "2026-10-26",
@@ -19823,31 +20115,6 @@
 },
 {
 "section": "intern",
-"company": "Rivian",
-"title": "Software Engineer Co-op, Embedded Software",
-"url": "https://go.vansh.nyc/ER",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-10-05",
-"terms": [
-"Spring"
-],
-"degrees": [],
-"sources": [
-"vanshb03/Summer2027-Internships"
-],
-"reqs": null,
-"id": "1295161e0aa1",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-26",
-"stale": false
-},
-{
-"section": "intern",
 "company": "Juniper Networks",
 "title": "Infrastructure Deployment Automation Intern",
 "url": "https://go.vansh.nyc/H6",
@@ -19869,64 +20136,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-26",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Rivian",
-"title": "Software Engineer Intern Co-op - Embedded Software",
-"url": "https://careers.rivian.com/jobs/33832?icims=1",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-10-05",
-"terms": [
-"Spring 2027"
-],
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "f73f8fb860f4",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Atoms",
-"title": "Electrical Engineer Intern",
-"url": "https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
-"locations": [
-"SF"
-],
-"posted": "2026-10-05",
-"terms": [
-"Winter 2027",
-"Summer 2027"
-],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "f22c0d6445c6",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
 "stale": false
 },
 {
@@ -20376,33 +20585,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-26",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Tesla",
-"title": "Embedded Software Developer Intern - Vehicle Suspension",
-"url": "https://www.tesla.com/careers/search/job/285153",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-09-30",
-"terms": [
-"Spring 2027"
-],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "1e618ccd5bb8",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
 "stale": false
 },
 {
@@ -21879,34 +22061,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-26",
-"stale": false
-},
-{
-"section": "intern",
-"company": "Tesla",
-"title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
-"url": "https://www.tesla.com/careers/search/job/283447",
-"locations": [
-"Palo Alto, CA"
-],
-"posted": "2026-09-15",
-"terms": [
-"Winter 2027",
-"Spring 2027"
-],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "488f443ac328",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
 "stale": false
 },
 {
@@ -24540,33 +24694,6 @@
 },
 {
 "section": "intern",
-"company": "Specter Aerospace",
-"title": "Embedded Software Co-op",
-"url": "https://specteraerospace.bamboohr.com/careers/119",
-"locations": [
-"Boston, MA"
-],
-"posted": "2026-08-13",
-"terms": [
-"Spring 2027"
-],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "7facc3f6262f",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "intern",
 "company": "ByteDance",
 "title": "Student Researcher - AI Foundation Model Infrastructure - Seed",
 "url": "https://jobs.bytedance.com/en/position/7673274910202988805/detail",
@@ -24780,33 +24907,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "intern",
-"company": "GE Appliances",
-"title": "Electrical Engineer Co-op",
-"url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Electrical-Engineering-Co-op-Summer-2027_REQ-26429",
-"locations": [
-"Louisville, KY"
-],
-"posted": "2026-08-05",
-"terms": [
-"Summer 2027"
-],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/Summer2027-Internships"
-],
-"reqs": null,
-"id": "9c75b083811b",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-11-20",
 "stale": false
 },
 {
