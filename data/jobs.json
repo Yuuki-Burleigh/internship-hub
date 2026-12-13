@@ -1,47 +1,47 @@
 {
 "meta": {
-"generated_at": "2026-12-12T07:21:18+00:00",
+"generated_at": "2026-12-13T05:47:43+00:00",
 "sources": {
 "github:vanshb03/New-Grad-2027": "ok: 861 read, 861 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2437 read, 2437 kept",
-"greenhouse:tanium": "ok: 70 read, 0 kept",
-"greenhouse:figma": "ok: 147 read, 1 kept",
-"greenhouse:vercel": "ok: 77 read, 0 kept",
-"greenhouse:okta": "ok: 345 read, 0 kept",
 "greenhouse:gitlab": "ok: 229 read, 0 kept",
-"greenhouse:datadog": "ok: 405 read, 0 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2449 read, 2449 kept",
+"greenhouse:vercel": "ok: 77 read, 0 kept",
+"greenhouse:tanium": "ok: 70 read, 0 kept",
 "greenhouse:verkada": "ok: 350 read, 3 kept",
+"greenhouse:coreweave": "ok: 330 read, 11 kept",
+"greenhouse:figma": "ok: 147 read, 1 kept",
 "greenhouse:fastly": "ok: 52 read, 0 kept",
-"greenhouse:scaleai": "ok: 162 read, 0 kept",
-"greenhouse:samsara": "ok: 314 read, 0 kept",
+"greenhouse:samsara": "ok: 315 read, 0 kept",
+"greenhouse:datadog": "ok: 405 read, 0 kept",
+"greenhouse:okta": "ok: 343 read, 0 kept",
 "greenhouse:sambanovasystems": "ok: 97 read, 4 kept",
-"greenhouse:coreweave": "ok: 331 read, 12 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2808 read, 2808 kept",
 "greenhouse:neuralink": "ok: 80 read, 7 kept",
 "greenhouse:tenstorrent": "ok: 140 read, 0 kept",
-"ashby:replit": "ok: 36 read, 1 kept",
-"greenhouse:axon": "ok: 466 read, 1 kept",
-"ashby:notion": "ok: 172 read, 0 kept",
+"greenhouse:scaleai": "ok: 162 read, 0 kept",
+"greenhouse:cloudflare": "ok: 551 read, 0 kept",
 "ashby:lambda": "ok: 116 read, 0 kept",
+"ashby:replit": "ok: 36 read, 1 kept",
+"ashby:notion": "ok: 172 read, 0 kept",
 "ashby:crusoe": "ok: 263 read, 0 kept",
-"greenhouse:cloudflare": "ok: 553 read, 0 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2206 read, 2206 kept",
-"amazon:security intern": "ok: 13 read, 3 kept",
+"greenhouse:axon": "ok: 467 read, 1 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2191 read, 2191 kept",
 "amazon:network intern": "ok: 3 read, 1 kept",
-"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"amazon:help desk": "ok: 24 read, 0 kept",
 "amazon:data center technician": "ok: 100 read, 34 kept",
-"amazon:IT support": "ok: 100 read, 5 kept",
-"amazon:IT intern": "ok: 100 read, 6 kept",
+"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
+"amazon:security intern": "ok: 13 read, 3 kept",
 "amazon:network technician": "ok: 100 read, 5 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2810 read, 2810 kept",
+"amazon:help desk": "ok: 24 read, 0 kept",
+"amazon:IT support": "ok: 100 read, 5 kept",
 "lever:palantir": "ok: 309 read, 9 kept",
-"ashby:openai": "ok: 905 read, 1 kept",
-"greenhouse:spacex": "ok: 3479 read, 16 kept",
+"amazon:IT intern": "ok: 100 read, 6 kept",
+"ashby:openai": "ok: 904 read, 1 kept",
+"greenhouse:spacex": "ok: 3481 read, 16 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
-"count": 553,
-"new_today": 17
+"count": 550,
+"new_today": 1
 },
 "listings": [
 {
@@ -309,6 +309,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-11",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "IT Support Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002",
+"locations": [
+"Cape Canaveral, FL"
+],
+"posted": "2026-12-10",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "0d677e104960",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-13",
 "stale": false
 },
 {
@@ -1332,32 +1358,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-06",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "SpaceX",
-"title": "IT Support Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8969965002?gh_jid=8969965002",
-"locations": [
-"Redmond, WA"
-],
-"posted": "2026-12-04",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "ede775511742",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-12",
 "stale": false
 },
 {
@@ -2388,32 +2388,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-11-26",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Muskogee, OK (Mid-day shift)",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4731092006",
-"locations": [
-"Muskogee, OK"
-],
-"posted": "2026-11-23",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "30087bceef5f",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-11-24",
 "stale": false
 },
 {
@@ -9883,33 +9857,6 @@
 },
 {
 "section": "newgrad",
-"company": "General Motors",
-"title": "Machine Learning Systems Engineer - Data Labeling Engineering",
-"url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
-"locations": [
-"Sunnyvale, CA"
-],
-"posted": "2026-09-09",
-"terms": [],
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "5c1480ac0e3a",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-08",
-"stale": false
-},
-{
-"section": "newgrad",
 "company": "RTX",
 "title": "Systems Engineer 1",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Systems-Engineer-I--Onsite-Portsmouth--RI_01872102",
@@ -13580,31 +13527,6 @@
 ],
 "reqs": null,
 "id": "33d585687a95",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Neuralink",
-"title": "Electrical Engineer - Implant Embedded Systems",
-"url": "https://boards.greenhouse.io/neuralink/jobs/7702524003",
-"locations": [
-"Austin, TX"
-],
-"posted": "2026-04-16",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "70b463bccfcf",
 "tags": [
 "Hardware"
 ],
