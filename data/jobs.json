@@ -1,49 +1,75 @@
 {
 "meta": {
-"generated_at": "2026-12-13T05:47:43+00:00",
+"generated_at": "2026-12-14T05:24:32+00:00",
 "sources": {
 "github:vanshb03/New-Grad-2027": "ok: 861 read, 861 kept",
-"greenhouse:gitlab": "ok: 229 read, 0 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2449 read, 2449 kept",
-"greenhouse:vercel": "ok: 77 read, 0 kept",
 "greenhouse:tanium": "ok: 70 read, 0 kept",
-"greenhouse:verkada": "ok: 350 read, 3 kept",
-"greenhouse:coreweave": "ok: 330 read, 11 kept",
-"greenhouse:figma": "ok: 147 read, 1 kept",
-"greenhouse:fastly": "ok: 52 read, 0 kept",
-"greenhouse:samsara": "ok: 315 read, 0 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2471 read, 2471 kept",
 "greenhouse:datadog": "ok: 405 read, 0 kept",
-"greenhouse:okta": "ok: 343 read, 0 kept",
-"greenhouse:sambanovasystems": "ok: 97 read, 4 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2808 read, 2808 kept",
+"greenhouse:figma": "ok: 146 read, 1 kept",
+"greenhouse:vercel": "ok: 77 read, 0 kept",
+"greenhouse:fastly": "ok: 52 read, 0 kept",
+"greenhouse:okta": "ok: 340 read, 0 kept",
 "greenhouse:neuralink": "ok: 80 read, 7 kept",
-"greenhouse:tenstorrent": "ok: 140 read, 0 kept",
+"greenhouse:coreweave": "ok: 329 read, 11 kept",
+"greenhouse:sambanovasystems": "ok: 96 read, 4 kept",
+"greenhouse:verkada": "ok: 349 read, 3 kept",
+"greenhouse:samsara": "ok: 317 read, 0 kept",
+"greenhouse:gitlab": "ok: 230 read, 0 kept",
 "greenhouse:scaleai": "ok: 162 read, 0 kept",
-"greenhouse:cloudflare": "ok: 551 read, 0 kept",
-"ashby:lambda": "ok: 116 read, 0 kept",
+"greenhouse:tenstorrent": "ok: 140 read, 0 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2190 read, 2190 kept",
 "ashby:replit": "ok: 36 read, 1 kept",
-"ashby:notion": "ok: 172 read, 0 kept",
+"ashby:lambda": "ok: 116 read, 0 kept",
+"greenhouse:cloudflare": "ok: 552 read, 0 kept",
 "ashby:crusoe": "ok: 263 read, 0 kept",
-"greenhouse:axon": "ok: 467 read, 1 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2191 read, 2191 kept",
-"amazon:network intern": "ok: 3 read, 1 kept",
-"amazon:data center technician": "ok: 100 read, 34 kept",
-"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"amazon:security intern": "ok: 13 read, 3 kept",
-"amazon:network technician": "ok: 100 read, 5 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2810 read, 2810 kept",
-"amazon:help desk": "ok: 24 read, 0 kept",
-"amazon:IT support": "ok: 100 read, 5 kept",
+"ashby:openai": "ok: 903 read, 1 kept",
+"ashby:notion": "ok: 171 read, 0 kept",
 "lever:palantir": "ok: 309 read, 9 kept",
+"github:LuisaE/opportunities": "ok: 46 read, 46 kept",
+"amazon:help desk": "ok: 24 read, 0 kept",
+"amazon:network intern": "ok: 3 read, 1 kept",
+"amazon:security intern": "ok: 14 read, 3 kept",
+"greenhouse:axon": "ok: 469 read, 1 kept",
+"amazon:network technician": "ok: 100 read, 5 kept",
+"amazon:data center technician": "ok: 100 read, 34 kept",
+"amazon:IT support": "ok: 100 read, 5 kept",
 "amazon:IT intern": "ok: 100 read, 6 kept",
-"ashby:openai": "ok: 904 read, 1 kept",
-"greenhouse:spacex": "ok: 3481 read, 16 kept",
+"greenhouse:spacex": "ok: 3484 read, 16 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
-"count": 550,
-"new_today": 1
+"count": 551,
+"new_today": 3
 },
 "listings": [
+{
+"section": "newgrad",
+"company": "Hewlett Packard Enterprise",
+"title": "Electrical Hardware Engineer 1",
+"url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted": "2026-12-13",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "fd55e139d23f",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-14",
+"stale": false
+},
 {
 "section": "newgrad",
 "company": "Oracle",
@@ -140,6 +166,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-12",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "SpaceX",
+"title": "IT Support Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8982109002?gh_jid=8982109002",
+"locations": [
+"Westminster, MD"
+],
+"posted": "2026-12-11",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": 1
+},
+"id": "e1004752c973",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-14",
 "stale": false
 },
 {
@@ -309,32 +361,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-11",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "SpaceX",
-"title": "IT Support Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002",
-"locations": [
-"Cape Canaveral, FL"
-],
-"posted": "2026-12-10",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": 1
-},
-"id": "0d677e104960",
-"tags": [
-"IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-13",
 "stale": false
 },
 {
@@ -1998,6 +2024,31 @@
 "stale": false
 },
 {
+"section": "newgrad",
+"company": "Carnegie Mellon University",
+"title": "Research Assistant - College of Engineering - Department of Electrical and Computer Engineering",
+"url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025378",
+"locations": [
+"Pittsburgh, PA"
+],
+"posted": "2026-11-30",
+"terms": [],
+"degrees": [
+"Associate's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "7de050f6d4ba",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-01",
+"stale": false
+},
+{
 "section": "qualify",
 "company": "Axon",
 "title": "Technical Software Support Engineer I",
@@ -2018,31 +2069,6 @@
 "id": "d31856ddc4f5",
 "tags": [
 "IT & Support"
-],
-"underclass": false,
-"first_seen": "2026-12-01",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Carnegie Mellon University",
-"title": "Research Assistant - College of Engineering - Department of Electrical and Computer Engineering",
-"url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025378",
-"locations": [
-"Pittsburgh, PA"
-],
-"posted": "2026-11-30",
-"terms": [],
-"degrees": [
-"Associate's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "7de050f6d4ba",
-"tags": [
-"Hardware"
 ],
 "underclass": false,
 "first_seen": "2026-12-01",
@@ -6546,6 +6572,32 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "SpaceX",
+"title": "Data Center Technician",
+"url": "https://boards.greenhouse.io/spacex/jobs/8919885002?gh_jid=8919885002",
+"locations": [
+"Bastrop, TX"
+],
+"posted": "2026-10-27",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:spacex"
+],
+"reqs": {
+"degree": "high school",
+"years": null
+},
+"id": "6a7ae693b674",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-14",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "SambaNova Systems",
 "title": "Post-Silicon Validation Engineer New Grad",
@@ -8706,32 +8758,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "SpaceX",
-"title": "Data Center Technician",
-"url": "https://boards.greenhouse.io/spacex/jobs/8861870002?gh_jid=8861870002",
-"locations": [
-"Starbase, TX"
-],
-"posted": "2026-10-02",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:spacex"
-],
-"reqs": {
-"degree": "high school",
-"years": null
-},
-"id": "4e8149b5fe7a",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-12",
 "stale": false
 },
 {
