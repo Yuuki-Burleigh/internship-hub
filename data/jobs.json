@@ -1,49 +1,122 @@
 {
 "meta": {
-"generated_at": "2026-12-23T20:22:20+00:00",
+"generated_at": "2026-12-24T20:25:23+00:00",
 "sources": {
-"github:vanshb03/New-Grad-2027": "ok: 880 read, 880 kept",
-"greenhouse:tanium": "ok: 71 read, 0 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2695 read, 2695 kept",
-"greenhouse:gitlab": "ok: 239 read, 0 kept",
-"greenhouse:okta": "ok: 328 read, 0 kept",
-"greenhouse:vercel": "ok: 81 read, 0 kept",
+"github:vanshb03/New-Grad-2027": "ok: 886 read, 886 kept",
 "greenhouse:verkada": "ok: 364 read, 4 kept",
-"greenhouse:fastly": "ok: 50 read, 0 kept",
+"greenhouse:okta": "ok: 318 read, 0 kept",
+"greenhouse:tanium": "ok: 70 read, 0 kept",
+"greenhouse:vercel": "ok: 81 read, 0 kept",
 "greenhouse:figma": "ok: 152 read, 1 kept",
-"greenhouse:coreweave": "ok: 335 read, 12 kept",
-"greenhouse:sambanovasystems": "ok: 98 read, 4 kept",
-"greenhouse:datadog": "ok: 380 read, 0 kept",
+"greenhouse:gitlab": "ok: 246 read, 0 kept",
+"greenhouse:fastly": "ok: 49 read, 0 kept",
+"greenhouse:coreweave": "ok: 334 read, 11 kept",
+"github:vanshb03/Summer2027-Internships": "ok: 2719 read, 2719 kept",
+"greenhouse:datadog": "ok: 375 read, 0 kept",
+"greenhouse:neuralink": "ok: 78 read, 7 kept",
 "greenhouse:samsara": "ok: 308 read, 0 kept",
-"greenhouse:scaleai": "ok: 148 read, 0 kept",
-"greenhouse:neuralink": "ok: 77 read, 7 kept",
+"greenhouse:sambanovasystems": "ok: 98 read, 4 kept",
 "greenhouse:tenstorrent": "ok: 140 read, 0 kept",
-"greenhouse:cloudflare": "ok: 544 read, 0 kept",
+"greenhouse:scaleai": "ok: 145 read, 0 kept",
+"greenhouse:cloudflare": "ok: 543 read, 0 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2180 read, 2180 kept",
 "ashby:replit": "ok: 31 read, 1 kept",
-"ashby:lambda": "ok: 116 read, 0 kept",
-"ashby:crusoe": "ok: 243 read, 0 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2168 read, 2168 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2896 read, 2896 kept",
-"ashby:notion": "ok: 175 read, 0 kept",
-"greenhouse:axon": "ok: 438 read, 1 kept",
+"ashby:lambda": "ok: 117 read, 0 kept",
+"greenhouse:axon": "ok: 447 read, 1 kept",
+"amazon:data center technician": "ok: 100 read, 60 kept",
+"ashby:notion": "ok: 174 read, 0 kept",
+"amazon:IT support": "ok: 100 read, 38 kept",
 "amazon:network intern": "ok: 3 read, 1 kept",
-"amazon:security intern": "ok: 13 read, 3 kept",
-"amazon:help desk": "ok: 23 read, 0 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 2905 read, 2905 kept",
+"ashby:crusoe": "ok: 243 read, 0 kept",
 "github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"amazon:IT support": "ok: 100 read, 50 kept",
-"lever:palantir": "ok: 315 read, 8 kept",
+"amazon:help desk": "ok: 23 read, 0 kept",
 "amazon:network technician": "ok: 100 read, 5 kept",
-"amazon:data center technician": "ok: 100 read, 50 kept",
-"amazon:IT intern": "ok: 100 read, 6 kept",
-"ashby:openai": "ok: 888 read, 1 kept",
-"greenhouse:spacex": "ok: 3631 read, 14 kept",
+"amazon:security intern": "ok: 13 read, 3 kept",
+"lever:palantir": "ok: 315 read, 8 kept",
+"ashby:openai": "ok: 877 read, 1 kept",
+"amazon:IT intern": "ok: 100 read, 5 kept",
+"greenhouse:spacex": "ok: 3635 read, 14 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
 "count": 526,
-"new_today": 10
+"new_today": 6
 },
 "listings": [
+{
+"section": "newgrad",
+"company": "SAIC",
+"title": "Electrical Engineer",
+"url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291",
+"locations": [
+"Middletown, RI"
+],
+"posted": "2026-12-24",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "4d27d0259a65",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "PlanetiQ",
+"title": "Embedded Software Engineer",
+"url": "https://go.vansh.nyc/28m",
+"locations": [
+"Golden, CO"
+],
+"posted": "2026-12-23",
+"terms": [],
+"degrees": [],
+"sources": [
+"vanshb03/New-Grad-2027"
+],
+"reqs": null,
+"id": "4423c65d6501",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Emerson Electric",
+"title": "Analog & Embedded Hardware Design Engineer",
+"url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119",
+"locations": [
+"Shakopee, MN"
+],
+"posted": "2026-12-23",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "98ed99e72ed1",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
 {
 "section": "qualify",
 "company": "CoreWeave",
@@ -108,7 +181,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:IT support"
+"amazon:data center technician"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -134,7 +207,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:IT support"
+"amazon:data center technician"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -239,7 +312,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:IT support"
+"amazon:data center technician"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -822,30 +895,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-12-16",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "PGTEK",
-"title": "Data Center Hardware Engineer",
-"url": "https://apply.workable.com/pgtek/j/A9F74F00E6/apply",
-"locations": [
-"Phoenix, AZ"
-],
-"posted": "2026-12-15",
-"terms": [],
-"degrees": [],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "4d0dfa37cff0",
-"tags": [
-"Cloud & Infra",
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-12-17",
 "stale": false
 },
 {
@@ -2945,32 +2994,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Muskogee, OK",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4731092006",
-"locations": [
-"Muskogee, OK"
-],
-"posted": "2026-11-23",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "af19231a01ad",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-19",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "Fiserv",
 "title": "Product Support Engineer",
@@ -4588,6 +4611,32 @@
 "stale": false
 },
 {
+"section": "qualify",
+"company": "CoreWeave",
+"title": "Data Center Technician - Sandusky, OH",
+"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4723558006",
+"locations": [
+"Sandusky, OH"
+],
+"posted": "2026-11-09",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:coreweave"
+],
+"reqs": {
+"degree": "equivalent ok",
+"years": null
+},
+"id": "a1d451ab0fcc",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
+{
 "section": "newgrad",
 "company": "TTM Technologies",
 "title": "Electrical Design Engineer 1",
@@ -5445,32 +5494,6 @@
 "id": "721cc442d045",
 "tags": [
 "Network"
-],
-"underclass": false,
-"first_seen": "2026-11-03",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Fortinet",
-"title": "Embedded Software Developer",
-"url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852",
-"locations": [
-"Sunnyvale, CA"
-],
-"posted": "2026-11-02",
-"terms": [],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "9fac637039fc",
-"tags": [
-"Hardware"
 ],
 "underclass": false,
 "first_seen": "2026-11-03",
@@ -7007,6 +7030,34 @@
 },
 {
 "section": "newgrad",
+"company": "Amazon",
+"title": "ASIC Engineer 1",
+"url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+"locations": [
+"Seattle, WA",
+"Austin, TX",
+"Cupertino, CA"
+],
+"posted": "2026-10-23",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "bd451364a013",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
+{
+"section": "newgrad",
 "company": "Citi",
 "title": "Technology Analyst - Application Development",
 "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Application-Development--Full-Time-Analyst--Irving---USA--2027_261004387",
@@ -7339,6 +7390,31 @@
 },
 {
 "section": "newgrad",
+"company": "Shield AI",
+"title": "Engineer 1 New Grad - Electrical Integration & Test",
+"url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2/application?embed=true",
+"locations": [
+"Seattle, WA"
+],
+"posted": "2026-10-21",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "ff01cb6666ca",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-24",
+"stale": false
+},
+{
+"section": "newgrad",
 "company": "Draper",
 "title": "Analog Hardware Design Engineer 1",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Power-Engineer-1_JR003062",
@@ -7416,32 +7492,6 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Sandusky, OH",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4722834006",
-"locations": [
-"Sandusky, OH"
-],
-"posted": "2026-10-20",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "not mentioned",
-"years": null
-},
-"id": "5d2a36aaf80c",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-23",
 "stale": false
 },
 {
@@ -10481,29 +10531,6 @@
 },
 {
 "section": "newgrad",
-"company": "Shield AI",
-"title": "Software Engineer 1 - Hardware Test",
-"url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true",
-"locations": [
-"Seattle, WA"
-],
-"posted": "2026-08-25",
-"terms": [],
-"degrees": [],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "ee69c515bc84",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-11-24",
-"stale": false
-},
-{
-"section": "newgrad",
 "company": "TrellisWare Technologies",
 "title": "Hardware Engineer - Multiple Teams",
 "url": "https://job-boards.greenhouse.io/trelliswaretechnologies-newgrads/jobs/4382014009",
@@ -12669,31 +12696,6 @@
 "id": "c4b50f0042d2",
 "tags": [
 "Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-10-23",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "Relay",
-"title": "Software Engineer Associate - Embedded Development",
-"url": "https://job-boards.greenhouse.io/relaypro/jobs/7968124",
-"locations": [
-"Raleigh, NC"
-],
-"posted": "2026-05-30",
-"terms": [],
-"degrees": [
-"Bachelor's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "f619ccd18fbe",
-"tags": [
-"Hardware"
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
