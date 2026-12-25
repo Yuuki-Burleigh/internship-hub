@@ -1,49 +1,276 @@
 {
 "meta": {
-"generated_at": "2026-12-24T20:25:23+00:00",
+"generated_at": "2026-12-25T20:21:52+00:00",
 "sources": {
+"github:vanshb03/Summer2027-Internships": "ok: 2763 read, 2763 kept",
 "github:vanshb03/New-Grad-2027": "ok: 886 read, 886 kept",
+"github:SimplifyJobs/Summer2027-Internships": "ok: 3039 read, 3039 kept",
 "greenhouse:verkada": "ok: 364 read, 4 kept",
-"greenhouse:okta": "ok: 318 read, 0 kept",
-"greenhouse:tanium": "ok: 70 read, 0 kept",
 "greenhouse:vercel": "ok: 81 read, 0 kept",
-"greenhouse:figma": "ok: 152 read, 1 kept",
-"greenhouse:gitlab": "ok: 246 read, 0 kept",
 "greenhouse:fastly": "ok: 49 read, 0 kept",
-"greenhouse:coreweave": "ok: 334 read, 11 kept",
-"github:vanshb03/Summer2027-Internships": "ok: 2719 read, 2719 kept",
-"greenhouse:datadog": "ok: 375 read, 0 kept",
-"greenhouse:neuralink": "ok: 78 read, 7 kept",
-"greenhouse:samsara": "ok: 308 read, 0 kept",
 "greenhouse:sambanovasystems": "ok: 98 read, 4 kept",
+"greenhouse:figma": "ok: 152 read, 1 kept",
+"greenhouse:tanium": "ok: 70 read, 0 kept",
+"greenhouse:gitlab": "ok: 246 read, 0 kept",
+"greenhouse:okta": "ok: 314 read, 0 kept",
+"greenhouse:datadog": "ok: 375 read, 0 kept",
+"greenhouse:samsara": "ok: 312 read, 0 kept",
+"greenhouse:coreweave": "ok: 332 read, 11 kept",
+"greenhouse:cloudflare": "ok: 542 read, 0 kept",
+"greenhouse:neuralink": "ok: 78 read, 7 kept",
 "greenhouse:tenstorrent": "ok: 140 read, 0 kept",
 "greenhouse:scaleai": "ok: 145 read, 0 kept",
-"greenhouse:cloudflare": "ok: 543 read, 0 kept",
-"github:SimplifyJobs/New-Grad-Positions": "ok: 2180 read, 2180 kept",
 "ashby:replit": "ok: 31 read, 1 kept",
-"ashby:lambda": "ok: 117 read, 0 kept",
-"greenhouse:axon": "ok: 447 read, 1 kept",
-"amazon:data center technician": "ok: 100 read, 60 kept",
 "ashby:notion": "ok: 174 read, 0 kept",
-"amazon:IT support": "ok: 100 read, 38 kept",
-"amazon:network intern": "ok: 3 read, 1 kept",
-"github:SimplifyJobs/Summer2027-Internships": "ok: 2905 read, 2905 kept",
+"greenhouse:axon": "ok: 447 read, 1 kept",
+"github:SimplifyJobs/New-Grad-Positions": "ok: 2260 read, 2260 kept",
 "ashby:crusoe": "ok: 243 read, 0 kept",
+"ashby:lambda": "ok: 116 read, 0 kept",
 "github:LuisaE/opportunities": "ok: 46 read, 46 kept",
-"amazon:help desk": "ok: 23 read, 0 kept",
+"amazon:IT support": "ok: 100 read, 34 kept",
+"amazon:network intern": "ok: 3 read, 1 kept",
+"amazon:data center technician": "ok: 100 read, 63 kept",
 "amazon:network technician": "ok: 100 read, 5 kept",
-"amazon:security intern": "ok: 13 read, 3 kept",
+"amazon:help desk": "ok: 23 read, 0 kept",
 "lever:palantir": "ok: 315 read, 8 kept",
-"ashby:openai": "ok: 877 read, 1 kept",
+"amazon:security intern": "ok: 13 read, 3 kept",
+"ashby:openai": "ok: 878 read, 1 kept",
 "amazon:IT intern": "ok: 100 read, 5 kept",
-"greenhouse:spacex": "ok: 3635 read, 14 kept",
+"greenhouse:spacex": "ok: 3636 read, 14 kept",
 "greenhouse:xai": "failed: HTTPError: HTTP Error 404: Not Found"
 },
 "carried_from_failed_sources": 0,
-"count": 526,
-"new_today": 6
+"count": 534,
+"new_today": 11
 },
 "listings": [
+{
+"section": "newgrad",
+"company": "IBM",
+"title": "Entry Level Hardware Developer",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130874",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "260de74fcf70",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "IBM",
+"title": "IT Lab Technician Apprentice",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147826",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "1901af1311f4",
+"tags": [
+"IT & Support"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Ultium Cells",
+"title": "Vision Systems Engineer",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35",
+"locations": [
+"Warren, OH"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "8edfe63f53fc",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Lam Research",
+"title": "Electrical Engineer 1 - Electrical Engineering",
+"url": "https://lamresearch.eightfold.ai/careers/job/1099556271141",
+"locations": [
+"Fremont, CA"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "d158bf1cd93f",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Lockheed Martin",
+"title": "Electrical Engineer Level 2",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478263162",
+"locations": [
+"Orlando, FL"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "9faf4be574db",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Lockheed Martin",
+"title": "Electrical Engineer Early Career - RMS Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477784508",
+"locations": [
+"Owego, NY"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "1eb742e3d248",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "PlanetiQ",
+"title": "Entry-Level Embedded Software Engineer",
+"url": "https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply",
+"locations": [
+"Golden, CO"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "33c8514cc7ee",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Hidden Level",
+"title": "Electrical Engineer - Digital Hardware",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201484147374_1&requisitionId=9201484147374_1",
+"locations": [
+"Syracuse, NY"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Bachelor's"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "735ec3a8447a",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "Minth Group",
+"title": "AI Engineer - Embedded Enablement & Agentic AI",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7",
+"locations": [
+"Wixom, MI"
+],
+"posted": "2026-12-25",
+"terms": [],
+"degrees": [
+"Master's",
+"Associate's",
+"Certificate"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "55cbafa57853",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
+"stale": false
+},
 {
 "section": "newgrad",
 "company": "SAIC",
@@ -181,7 +408,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:data center technician"
+"amazon:IT support"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -207,7 +434,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:data center technician"
+"amazon:IT support"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -312,7 +539,7 @@
 "terms": [],
 "degrees": [],
 "sources": [
-"amazon:data center technician"
+"amazon:IT support"
 ],
 "reqs": {
 "degree": "not mentioned",
@@ -4611,32 +4838,6 @@
 "stale": false
 },
 {
-"section": "qualify",
-"company": "CoreWeave",
-"title": "Data Center Technician - Sandusky, OH",
-"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4723558006",
-"locations": [
-"Sandusky, OH"
-],
-"posted": "2026-11-09",
-"terms": [],
-"degrees": [],
-"sources": [
-"greenhouse:coreweave"
-],
-"reqs": {
-"degree": "equivalent ok",
-"years": null
-},
-"id": "a1d451ab0fcc",
-"tags": [
-"Cloud & Infra"
-],
-"underclass": false,
-"first_seen": "2026-12-24",
-"stale": false
-},
-{
 "section": "newgrad",
 "company": "TTM Technologies",
 "title": "Electrical Design Engineer 1",
@@ -6554,32 +6755,6 @@
 },
 {
 "section": "newgrad",
-"company": "Broadcom",
-"title": "Physical Design Engineer New Grad - ASIC Products Division (APD)",
-"url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R027516",
-"locations": [
-"San Jose, CA"
-],
-"posted": "2026-10-30",
-"terms": [],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "b62aff68fbca",
-"tags": [
-"Hardware"
-],
-"underclass": false,
-"first_seen": "2026-10-31",
-"stale": false
-},
-{
-"section": "newgrad",
 "company": "RTX",
 "title": "Electrical Engineer 1",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Electrical-Engineer-I_01884551",
@@ -7492,6 +7667,32 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
+"stale": false
+},
+{
+"section": "qualify",
+"company": "CoreWeave",
+"title": "Data Center Technician - Sandusky, OH",
+"url": "https://coreweave.com/careers/job?board=coreweave&gh_jid=4722834006",
+"locations": [
+"Sandusky, OH"
+],
+"posted": "2026-10-20",
+"terms": [],
+"degrees": [],
+"sources": [
+"greenhouse:coreweave"
+],
+"reqs": {
+"degree": "not mentioned",
+"years": null
+},
+"id": "5d2a36aaf80c",
+"tags": [
+"Cloud & Infra"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
 "stale": false
 },
 {
@@ -11542,32 +11743,6 @@
 {
 "section": "newgrad",
 "company": "TikTok",
-"title": "Backend Software Engineer Graduate - Privacy and Security - Product",
-"url": "https://lifeattiktok.com/search/7670387719826786565",
-"locations": [
-"San Jose, CA"
-],
-"posted": "2026-08-07",
-"terms": [],
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"sources": [
-"SimplifyJobs/New-Grad-Positions"
-],
-"reqs": null,
-"id": "37e7244106a9",
-"tags": [
-"Security"
-],
-"underclass": false,
-"first_seen": "2026-12-05",
-"stale": false
-},
-{
-"section": "newgrad",
-"company": "TikTok",
 "title": "Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live",
 "url": "https://lifeattiktok.com/search/7670876337129425205",
 "locations": [
@@ -12511,6 +12686,33 @@
 ],
 "underclass": false,
 "first_seen": "2026-10-23",
+"stale": false
+},
+{
+"section": "newgrad",
+"company": "GM Performance Power Units",
+"title": "Embedded Software Engineer - Energy Recovery System",
+"url": "https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887",
+"locations": [
+"Concord, NC"
+],
+"posted": "2026-06-15",
+"terms": [],
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"sources": [
+"SimplifyJobs/New-Grad-Positions"
+],
+"reqs": null,
+"id": "fb8a69135d52",
+"tags": [
+"Hardware"
+],
+"underclass": false,
+"first_seen": "2026-12-25",
 "stale": false
 },
 {
